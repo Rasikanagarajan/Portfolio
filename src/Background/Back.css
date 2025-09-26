@@ -1,0 +1,36 @@
+
+.orb-container {
+  width: 600px;
+  height: 600px;
+  margin: 10px auto 0; 
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .orb-container {
+    width: 450px;
+    height: 450px;
+    margin-top: 80px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .orb-container {
+    width: 320px;
+    height: 320px;
+    margin-top: 70px;
+  }
+}
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+  .orb-container {
+    width: 220px;
+    height: 220px;
+    margin-top: 40px;
+  }
+}
