@@ -25,6 +25,7 @@ function App() {
     <Project/>
     <Certificates/>
     <Contact/>
+    
     </>
   )
 }
