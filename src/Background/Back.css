@@ -1,4 +1,6 @@
-
+body{
+  background-color: black;
+}
 .orb-container {
   width: 600px;
   height: 600px;

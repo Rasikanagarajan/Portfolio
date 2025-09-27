@@ -1,6 +1,6 @@
 .certificates-section {
   padding: 40px;
-  background-color: #fff;
+  background-color: #111;
   font-family: 'Segoe UI', sans-serif;
 }
 
@@ -25,7 +25,7 @@
 } */
 
 .certificate-card {
-  background: #fff;
+  background: #111;
   border-left: 5px solid #00d4ff;
   padding: 20px;
   box-shadow: 0 2px 2px rgba(0,0,0,0.1);
@@ -43,7 +43,7 @@
 .certificate-card h3 {
   margin: 0;
   font-size: 18px;
-  color: #222;
+  color: #fff;
 }
 
 .certificate-card p {
@@ -52,7 +52,7 @@
 }
 .certificate-card li{
     list-style-type: none;
-    color: black;
+    color: #fff;
 }
 
 .view-more-wrapper {

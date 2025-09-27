@@ -1,6 +1,6 @@
 .skills-section {
   padding: 50px 100px;
-  color: #111;
+  color: #fff;
 }
 
 .skills-title {
@@ -90,7 +90,7 @@
 
 /* What I Bring */
 .what-i-bring {
-  margin-top: 40px;
+  margin-top: 80px;
   padding: 20px;
   background-color: #1a1a1a;
   border-radius: 10px;
